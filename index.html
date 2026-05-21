@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ross Lawrie — Learning Design Specialist</title>
+  <meta name="description" content="Ross Lawrie — Learning Design Specialist based in New Zealand. Instructional design, eLearning, and interactive learning experiences." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ NAV PROGRESS BAR ░░ -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-label="Page scroll progress"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Ross Lawrie — Home">
+        <span class="nav__logo-initials">RL</span>
+        <span class="nav__logo-name">Ross Lawrie</span>
+      </a>
+
+      <ul class="nav__links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#tools">Skills</a></li>
+        <li><a href="#contact" class="nav__cta">Get in Touch</a></li>
+      </ul>
+
+      <button class="nav__burger" id="burger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile drawer -->
+    <div class="nav__mobile" id="mobileMenu" aria-hidden="true">
+      <ul role="list">
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#portfolio" class="mobile-link">Portfolio</a></li>
+        <li><a href="#tools" class="mobile-link">Skills</a></li>
+        <li><a href="#contact" class="mobile-link">Get in Touch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ░░ HERO ░░ -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__dots" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__text">
+
+          <!-- Course-style label -->
+          <div class="hero__course-label" aria-label="Course label">
+            <span class="course-dot course-dot--blue"></span>
+            Learning Design Portfolio
+          </div>
+
+          <h1 class="hero__name" id="hero-heading">
+            Hi, I'm <span class="hero__name-highlight">Ross Lawrie</span>
+          </h1>
+
+          <p class="hero__role">Senior Learning Design Specialist</p>
+
+          <p class="hero__bio">
+            I design <strong>end-to-end learning solutions and pathways</strong> that drive measurable capability growth. 
+            From interactive eLearning and scenario-based modules to comprehensive blended programmes, I focus on changing behaviour on the job. 
+            Originally from <strong>Scotland, UK</strong> and now based in <strong>Wellington, NZ</strong>, 
+            I bring a direct, warm, and evidence-based approach to every project.
+          </p>
+
+          <div class="hero__chips" role="list" aria-label="Specialisms">
+            <span role="listitem">📐 Instructional Design</span>
+            <span role="listitem">🔄 Blended Learning</span>
+            <span role="listitem">🤝 Stakeholder Advisory</span>
+            <span role="listitem">👥 Team Leadership</span>
+          </div>
+
+          <div class="hero__actions">
+            <a href="#portfolio" class="btn btn--primary">
+              <span class="btn__icon" aria-hidden="true">▶</span>
+              View My Work
+            </a>
+            <a href="#contact" class="btn btn--outline">Let's Talk</a>
+          </div>
+        </div>
+
+        <!-- eLearning-style profile card -->
+        <div class="hero__card" aria-label="Learner profile card">
+          <div class="profile-card">
+            <div class="profile-card__avatar" aria-hidden="true">
+              <img src="assets/ross.png" alt="Ross Lawrie" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; position: relative; z-index: 1;">
+              <div class="profile-card__avatar-ring"></div>
+            </div>
+            <div class="profile-card__name">Ross Lawrie</div>
+            <div class="profile-card__title">Learning Design Specialist</div>
+            <div class="profile-card__location">
+              <span aria-hidden="true">📍</span> Wellington, New Zealand
+            </div>
+            <div class="profile-card__divider" aria-hidden="true"></div>
+            <div class="profile-card__stats" role="list">
+              <div class="profile-stat" role="listitem">
+                <span class="profile-stat__num">12+</span>
+                <span class="profile-stat__label">Years Experience</span>
+              </div>
+              <div class="profile-stat" role="listitem">
+                <span class="profile-stat__num">MSc</span>
+                <span class="profile-stat__label">TESOL & Computer Assisted Learning</span>
+              </div>
+              <div class="profile-stat" role="listitem">
+                <span class="profile-stat__num">Expertise</span>
+                <span class="profile-stat__label">Multi Sector</span>
+              </div>
+            </div>
+            <div class="profile-card__badge" role="img" aria-label="Verified: Learning Design Expert">
+              <span aria-hidden="true">✓</span> Learning Design Expert
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section class="section section--warm" id="about" aria-labelledby="about-heading">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label">
+            <span class="label-pill">Module 01</span>
+            About Me
+          </div>
+          <h2 class="section__title" id="about-heading">My Learning Design <em>Philosophy</em></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>Learning doesn't happen just because content exists. It happens when people are <strong>engaged, challenged, and supported</strong> at exactly the right moment. That's the philosophy I bring to every brief I take on.</p>
+            <p>I hold an MSc in TESOL and Computer Assisted Learning, and my career spans over a decade of senior academic management and digital learning strategy across the UK, Ireland, Saudi Arabia, Oman, and New Zealand.</p>
+            <p>Whether I am leading multidisciplinary teams as a Director of Studies, consulting on enterprise LMS implementations, or designing bespoke compliance modules for global organizations, my focus remains the same: <strong>working backwards from the learner's needs to deliver measurable business outcomes.</strong></p>
+          </div>
+
+          <div class="about-values">
+            <div class="value-card">
+              <div class="value-card__icon" aria-hidden="true">🧠</div>
+              <div class="value-card__content">
+                <h3>Evidence-Based</h3>
+                <p>Cognitive load theory, spaced repetition, retrieval practice — not buzzwords, but tools I genuinely use.</p>
+              </div>
+            </div>
+            <div class="value-card">
+              <div class="value-card__icon" aria-hidden="true">🤝</div>
+              <div class="value-card__content">
+                <h3>Collaborative</h3>
+                <p>I work with SMEs and stakeholders as partners, not just sources. The best courses are built together.</p>
+              </div>
+            </div>
+            <div class="value-card">
+              <div class="value-card__icon" aria-hidden="true">📏</div>
+              <div class="value-card__content">
+                <h3>Outcome-Focused</h3>
+                <p>If we can't measure whether it worked, we need to redesign the question — not just the module.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ PORTFOLIO ░░ -->
+    <section class="section section--white" id="portfolio" aria-labelledby="portfolio-heading">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label">
+            <span class="label-pill label-pill--saffron">Module 02</span>
+            Portfolio
+          </div>
+          <h2 class="section__title" id="portfolio-heading">Learning &amp; <em>Interactive</em> Work</h2>
+          <p class="section__desc">A selection of eLearning modules and learning programmes — built in Articulate Storyline 360, Rise 360, and custom blended formats.</p>
+        </div>
+
+        <!-- Course-style module grid -->
+        <div class="modules-grid" role="list">
+
+          <article class="module-card module-card--featured" role="listitem" aria-label="Academic Writing Support Suite">
+            <div class="module-card__banner">
+              <img src="assets/sentences.jpg" alt="Sentence Structure and Punctuation" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+            </div>
+            <div class="module-card__body">
+              <div class="module-card__meta">
+                <span class="chip chip--blue">Storyline 360</span>
+                <span class="chip">Higher Ed</span>
+                <span class="chip">Curriculum Design</span>
+              </div>
+              <h3 class="module-card__title">Academic Writing Support Suite</h3>
+              <p class="module-card__desc">An end-to-end curriculum design project built to support international university students. Following a comprehensive needs analysis, I designed and developed a targeted suite of modules addressing common grammatical barriers, enabling students to succeed in high-stakes academic writing.</p>
+              <div class="module-card__outcome">
+                <span class="outcome-icon" aria-hidden="true">📐</span>
+                <span><strong>Value Add:</strong> Full lifecycle delivery from TNA and curriculum mapping to final rapid-authoring build.</span>
+              </div>
+              <a href="scorm-modules/sentences/index.html" class="btn btn--primary btn--sm" target="_blank">Launch Module →</a>
+            </div>
+          </article>
+
+          <article class="module-card" role="listitem" aria-label="Safety Critical Communications">
+            <div class="module-card__banner">
+              <img src="assets/safety.png" alt="Safety Critical Communications Protocol" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+            </div>
+            <div class="module-card__body">
+              <div class="module-card__meta">
+                <span class="chip chip--saffron">Rise 360</span>
+                <span class="chip">Compliance</span>
+                <span class="chip">Flipped Learning</span>
+              </div>
+              <h3 class="module-card__title">Safety Critical Communications Protocol</h3>
+              <p class="module-card__desc">A rapid digital transformation initiative to digitize complex, safety-critical railway engineering theory. This enabled a flipped-classroom approach, removing heavy theory from the classroom so synchronous online sessions could focus entirely on practical facilitation.</p>
+              <div class="module-card__outcome">
+                <span class="outcome-icon" aria-hidden="true">🔄</span>
+                <span><strong>Value Add:</strong> Successfully transitioned high-risk, face-to-face compliance training to a blended digital model.</span>
+              </div>
+              <a href="scorm-modules/safety/index.html" class="btn btn--outline btn--sm" target="_blank">Launch Module →</a>
+            </div>
+          </article>
+
+          <article class="module-card" role="listitem" aria-label="Privilege Microlearning">
+            <div class="module-card__banner">
+              <img src="assets/privilege.png" alt="Diversity and Inclusion Privilege" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+            </div>
+            <div class="module-card__body">
+              <div class="module-card__meta">
+                <span class="chip chip--teal">Storyline 360</span>
+                <span class="chip">Microlearning</span>
+                <span class="chip">Corporate DEI</span>
+              </div>
+              <h3 class="module-card__title">Diversity & Inclusion: Privilege</h3>
+              <p class="module-card__desc">A strategic prototype aimed at Front Line Managers, designed to move inclusion training away from a "tick-box" HR exercise. This high-impact, 2-minute microlearning experience challenges biases and inspires actionable behavioral change in the workplace.</p>
+              <div class="module-card__outcome">
+                <span class="outcome-icon" aria-hidden="true">⏱️</span>
+                <span><strong>Value Add:</strong> Synthesized highly sensitive topics into rapid, impactful corporate learning.</span>
+              </div>
+              <a href="scorm-modules/privilege/index.html" class="btn btn--outline btn--sm" target="_blank">Launch Module →</a>
+            </div>
+          </article>
+
+          <article class="module-card" role="listitem" aria-label="Highway Code Stopping Distances">
+            <div class="module-card__banner">
+              <img src="assets/highwaycode.png" alt="Highway Code Stopping Distances" style="width: 100%; height: 100%; object-fit: cover; object-position: center;">
+            </div>
+            <div class="module-card__body">
+              <div class="module-card__meta">
+                <span class="chip chip--rose">Rise + Storyline</span>
+                <span class="chip">Proof of Concept</span>
+                <span class="chip">SME Consulting</span>
+              </div>
+              <h3 class="module-card__title">Highway Code: Stopping Distances</h3>
+              <p class="module-card__desc">A proof-of-concept developed in direct consultation with driving instruction SMEs. This module seamlessly embeds custom Storyline interactions within a Rise 360 framework to give learners a deeper, interactive understanding of theoretical concepts prior to practical application.</p>
+              <div class="module-card__outcome">
+                <span class="outcome-icon" aria-hidden="true">🧩</span>
+                <span><strong>Value Add:</strong> Showcased the technical integration of complex SCORM interactions within rapid authoring environments.</span>
+              </div>
+              <a href="scorm-modules/highwaycode/index.html" class="btn btn--outline btn--sm" target="_blank">Launch Module →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ TOOLS OF THE TRADE ░░ -->
+    <section class="section section--warm" id="tools" aria-labelledby="tools-heading">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label">
+            <span class="label-pill label-pill--teal">Module 03</span>
+            Skills
+          </div>
+          <h2 class="section__title" id="tools-heading">Tools of <em>the Trade</em></h2>
+          <p class="section__desc">The craft demands the right kit. Here's what I reach for — and why.</p>
+        </div>
+
+        <div class="tools-grid">
+
+          <div class="tool-category">
+            <div class="tool-category__header">
+              <span class="tool-category__icon" aria-hidden="true">🎓</span>
+              <h3 class="tool-category__title">Content Authoring</h3>
+            </div>
+            <div class="tool-list">
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--blue" aria-hidden="true">A360</div>
+                <div class="tool-item__info">
+                  <strong>Articulate Storyline & Rise</strong>
+                  <span>Custom branching scenarios, responsive courses, assessments</span>
+                </div>
+              </div>
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--saffron" aria-hidden="true">Cam</div>
+                <div class="tool-item__info">
+                  <strong>Camtasia & Snagit</strong>
+                  <span>Screencasting, video editing, and instructional media</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-category">
+            <div class="tool-category__header">
+              <span class="tool-category__icon" aria-hidden="true">🏫</span>
+              <h3 class="tool-category__title">LMS & Deployment</h3>
+            </div>
+            <div class="tool-list">
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--teal" aria-hidden="true">LMS</div>
+                <div class="tool-item__info">
+                  <strong>LearnUpon, Moodle & Blackboard</strong>
+                  <span>Course setup, reporting, and learner journey management</span>
+                </div>
+              </div>
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--rose" aria-hidden="true">Pkg</div>
+                <div class="tool-item__info">
+                  <strong>SCORM & xAPI Packaging</strong>
+                  <span>Building compliant packages via Articulate for seamless LMS integration</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-category">
+            <div class="tool-category__header">
+              <span class="tool-category__icon" aria-hidden="true">🎨</span>
+              <h3 class="tool-category__title">Print & Visual Design</h3>
+            </div>
+            <div class="tool-list">
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--blue" aria-hidden="true">ID</div>
+                <div class="tool-item__info">
+                  <strong>Adobe InDesign</strong>
+                  <span>Instructor guides, workbooks, and professional document layout</span>
+                </div>
+              </div>
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--teal" aria-hidden="true">Aff</div>
+                <div class="tool-item__info">
+                  <strong>Affinity Publisher & Photo</strong>
+                  <span>Asset creation, image editing, and resource design</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tool-category">
+            <div class="tool-category__header">
+              <span class="tool-category__icon" aria-hidden="true">📐</span>
+              <h3 class="tool-category__title">Strategy & Frameworks</h3>
+            </div>
+            <div class="tool-list">
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--teal" aria-hidden="true">AD</div>
+                <div class="tool-item__info">
+                  <strong>ADDIE & SAM</strong>
+                  <span>Iterative design, rapid prototyping, and stakeholder alignment</span>
+                </div>
+              </div>
+              <div class="tool-item">
+                <div class="tool-item__badge tool-item__badge--blue" aria-hidden="true">KM</div>
+                <div class="tool-item__info">
+                  <strong>Kirkpatrick Model</strong>
+                  <span>Evaluation planning and measuring true capability impact</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section class="section section--white" id="contact" aria-labelledby="contact-heading">
+      <div class="section__inner">
+        <div class="section__header">
+          <div class="section__label">
+            <span class="label-pill label-pill--rose">Module 04</span>
+            Contact
+          </div>
+          <h2 class="section__title" id="contact-heading">Let's Build <em>Something Great</em></h2>
+          <p class="section__desc">Got a learning challenge? I'd love to hear about it. Whether it's a quick question or a full design brief, get in touch.</p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <div class="contact-info">
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">✉️</div>
+              <div>
+                <div class="contact-card__label">Email</div>
+                <a href="mailto:ross@lawrie.xyz" class="contact-card__value">ross@lawrie.xyz</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">💼</div>
+              <div>
+                <div class="contact-card__label">LinkedIn</div>
+                <a href="https://www.linkedin.com/in/rosslawrie/" target="_blank" class="contact-card__value">linkedin.com/in/rosslawrie</a>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card__icon" aria-hidden="true">📍</div>
+              <div>
+                <div class="contact-card__label">Location</div>
+                <span class="contact-card__value">Porirua, Wellington 🇳🇿</span>
+              </div>
+            </div>
+            <div class="contact-avail">
+              <div class="contact-avail__dot" aria-hidden="true"></div>
+              <span>Currently available for new projects</span>
+            </div>
+          </div>
+          
+          <div class="contact-form-area">
+            <div class="contact-form-card">
+              <h3 class="contact-form-card__title">Send a Message</h3>
+              <form class="contact-form" novalidate aria-label="Contact form">
+                <div class="form-field">
+                  <label class="form-label" for="name">Your Name</label>
+                  <input class="form-input" type="text" id="name" name="name" placeholder="e.g. Jane Smith" autocomplete="name" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="email">Email Address</label>
+                  <input class="form-input" type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" />
+                </div>
+                <div class="form-field">
+                  <label class="form-label" for="message">What are you working on?</label>
+                  <textarea class="form-input form-textarea" id="message" name="message" rows="4" placeholder="Tell me about your learning challenge..."></textarea>
+                </div>
+                <button type="submit" class="btn btn--primary btn--full">
+                  <span aria-hidden="true">📨</span> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    </section>
+
+  </main>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__initials" aria-hidden="true">RL</span>
+        <div>
+          <div class="footer__name">Ross Lawrie</div>
+          <div class="footer__tagline">Learning Design Specialist · Wellington, NZ</div>
+        </div>
+      </div>
+      <div class="footer__copy">
+        <p>© 2026 Ross Lawrie. Designed with learning in mind.</p>
+        <p>Originally from 🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scotland, now based in Wellington, NZ.</p>
+      </div>
+      <a href="#hero" class="footer__top" aria-label="Back to top of page">↑ Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
