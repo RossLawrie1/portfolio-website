@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,400;1,700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="favicon.png">
 </head>
 <body>
 
@@ -412,7 +413,7 @@
               <div class="contact-card__icon" aria-hidden="true">📍</div>
               <div>
                 <div class="contact-card__label">Location</div>
-                <span class="contact-card__value">Porirua, Wellington 🇳🇿</span>
+                <span class="contact-card__value">Wellington, NZ</span>
               </div>
             </div>
             <div class="contact-avail">
@@ -424,23 +425,23 @@
           <div class="contact-form-area">
             <div class="contact-form-card">
               <h3 class="contact-form-card__title">Send a Message</h3>
-              <form class="contact-form" novalidate aria-label="Contact form">
+              <form class="contact-form" action="https://formspree.io/f/xeedgbdb" method="POST" aria-label="Contact form">
                 <div class="form-field">
                   <label class="form-label" for="name">Your Name</label>
-                  <input class="form-input" type="text" id="name" name="name" placeholder="e.g. Jane Smith" autocomplete="name" />
+                  <input class="form-input" type="text" id="name" name="name" placeholder="e.g. Jane Smith" autocomplete="name" required />
                 </div>
                 <div class="form-field">
                   <label class="form-label" for="email">Email Address</label>
-                  <input class="form-input" type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" />
+                  <input class="form-input" type="email" id="email" name="email" placeholder="jane@example.com" autocomplete="email" required />
                 </div>
                 <div class="form-field">
                   <label class="form-label" for="message">What are you working on?</label>
-                  <textarea class="form-input form-textarea" id="message" name="message" rows="4" placeholder="Tell me about your learning challenge..."></textarea>
+                  <textarea class="form-input form-textarea" id="message" name="message" rows="4" placeholder="Tell me about your learning challenge..." required></textarea>
                 </div>
                 <button type="submit" class="btn btn--primary btn--full">
                   <span aria-hidden="true">📨</span> Send Message
                 </button>
-              </form>
+</form></form>
             </div>
           </div>
           
